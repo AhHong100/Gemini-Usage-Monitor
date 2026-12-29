@@ -644,8 +644,8 @@ namespace GeminiUsageMonitorEN
                 if (remainingPct.HasValue)
                 {
                     double p = remainingPct.Value;
-                    if (p <= 15) accent = Color.FromArgb(239, 68, 68);
-                    else if (p <= 40) accent = Color.FromArgb(245, 158, 11);
+                    if (p < 35) accent = Color.FromArgb(239, 68, 68);
+                    else if (p <= 75) accent = Color.FromArgb(245, 158, 11);
                     else accent = Color.FromArgb(16, 185, 129);
                 }
 
@@ -1017,8 +1017,8 @@ namespace GeminiUsageMonitorEN
             Color accent = Color.FromArgb(100, 116, 139);
             if (remaining.HasValue)
             {
-                if (remaining.Value <= 15) accent = Color.FromArgb(239, 68, 68);
-                else if (remaining.Value <= 40) accent = Color.FromArgb(245, 158, 11);
+                if (remaining.Value < 35) accent = Color.FromArgb(239, 68, 68);
+                else if (remaining.Value <= 75) accent = Color.FromArgb(245, 158, 11);
                 else accent = Color.FromArgb(16, 185, 129);
             }
 
@@ -1060,6 +1060,7 @@ namespace GeminiUsageMonitorEN
         }
     }
 }
+
 
 
 

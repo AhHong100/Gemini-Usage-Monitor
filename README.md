@@ -1,8 +1,8 @@
-# Gemini Usage Monitor
+﻿# Gemini Usage Monitor
 
 A lightweight, native Windows desktop widget and system tray app that shows your **Gemini `Current usage` (`NOW`) remaining percentage** as a compact circular pie gauge.
 
-- **Single `NOW` pie gauge** — compact `104 x 104` rounded card, solid dark background, color-coded arc (green > 40%, amber 15-40%, red <= 15%).
+- **Single `NOW` pie gauge** — compact `104 x 104` rounded card, solid dark background, color-coded arc (green > 75%, amber 35-75%, red < 35%).
 - **Attaches to Gemini Window** — automatically appears when the Gemini desktop window is focused, moves with it, and hides when you switch to another app (toggleable via tray menu).
 - **One-click Close & Tray Controls** — clickable `X` close button in the top-right corner, drag anywhere to reposition, double-click to refresh, right-click for menu (`Refresh Now`, `Show Pie Widget`, `Attach to Gemini Window`, `Always on Top`, `Reset Widget Position`, `Sign In / Switch Google Account`, `Open Gemini Usage Page`, `Start with Windows`, `Open Data Folder`, `Exit`).
 - **Zero external npm dependencies** — built with Windows .NET Framework 4.x (`csc.exe`) and Node.js 22+ built-in `http` / `WebSocket`.
@@ -34,3 +34,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 - Inspired by the standalone Windows taskbar monitor concept of [tamakichi23/Gemini-Usage-Monitor](https://github.com/tamakichi23/Gemini-Usage-Monitor) (MIT License).
 - Not affiliated with or endorsed by Google. Because Gemini does not expose an official local quota API for consumer accounts, changes to the `gemini.google.com/usage` page layout may require updating the text parser in `collector.js`.
 - Licensed under the [MIT License](LICENSE).
+
