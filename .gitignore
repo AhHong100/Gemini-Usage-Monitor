@@ -1,0 +1,15 @@
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+
+# Logs & local state
+*.log
+*.tmp
+usage.json
+settings.json
+chrome-profile/
+
+# OS files
+Thumbs.db
+.DS_Store
